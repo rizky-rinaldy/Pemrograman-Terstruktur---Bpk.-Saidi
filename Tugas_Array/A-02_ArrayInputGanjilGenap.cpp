@@ -26,7 +26,7 @@ int main() {
             Jml_Ganjil++;
         };
     };
-    cout << "+===========================================================+" << endl;
+    cout << "+-----------------------------------------------------------+" << endl;
     cout << "| \tBanyaknya Bilangan Genap\t:\t" << Jml_Genap << "\t    |" << endl;
     cout << "| \tBanyaknya Bilangan Ganjil\t:\t" << Jml_Ganjil << "\t    |" << endl;
     cout << "+===========================================================+" << endl;
