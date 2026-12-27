@@ -1,0 +1,35 @@
+====================================================================
+          RNLD SERVICE AND SPAREPART - LAPORAN STOK & PENJUALAN    
+          Tanggal Cetak : 27-12-2026
+====================================================================
+
+[DATA STOK SPAREPART] (10 item)
+Kode      Nama Sparepart              Kategori       Stok    Min    Harga Beli    Harga Jual
+--------------------------------------------------------------------
+LC-IP13   LCD iPhone 13 OLED          LCD              15      5        650000        950000
+BT-SA54   BT Original Samsung A54     Baterai          14      5        145000        230000
+FC-RM12   Flex Charge RM Note 12      Flexibel         24      6         28000        650000
+BC-OPR8   Backdoor Oppo Reno 8T       Casing           18      4         42000         95000
+LC-SA34   LCD Amoled Galaxy A34       LCD              12      5        480000        720000
+BT-IP12   Battery High Iphone 12      Baterai          14      5        165000        285000
+CN-IP14   Connector Charger IP14      Flexibel         20      5         75000        150000
+CM-RM13   Kamera Belakang RM 13       Kamera            6      4         95000        185000
+SP-OPR9   Speaker Buzzer Reno 9       Audio            22      5         25000         60000
+LC-IA3+   LCD Itel A300+              LCD               8      2        105000        155000
+--------------------------------------------------------------------
+Total Nilai Stok (Modal) : Rp 24738000
+Total Nilai Stok (Jual)  : Rp 54080000
+
+[RIWAYAT PENJUALAN] (8 baris)
+Tanggal     Kode      Nama Sparepart               Qty        Harga          Total
+--------------------------------------------------------------------
+27-12-2026  LC-IP13   LCD iPhone 13 OLED             2       950000        1900000
+27-12-2026  BT-SA54   BT Original Samsung A54        1       230000         230000
+27-12-2026  FC-RM12   Flex Charge RM Note 12         3        65000         195000
+27-12-2026  BC-OPR8   Backdoor Oppo Reno 8T          2        95000         190000
+27-12-2026  BT-IP12   BT High Cap iPhone 12          2       275000         550000
+27-12-2026  LC-IP13   LCD iPhone 13 OLED             1       950000         950000
+27-12-2026  BT-IP12   Battery High Iphone 12         1       285000         285000
+27-12-2026  LC-IA3+   LCD Itel A300+                 2       155000         310000
+--------------------------------------------------------------------
+Total Omzet Tercatat     : Rp 4610000

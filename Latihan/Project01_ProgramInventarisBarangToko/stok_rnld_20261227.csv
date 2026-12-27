@@ -1,0 +1,11 @@
+Kode,Nama,Kategori,Kompatibilitas,Stok,StokMinimum,HargaModal,HargaJual,GaransiHari
+LC-IP13,"LCD iPhone 13 OLED",LCD,"iPhone 13 / 13 Mini",15,5,650000,950000,30
+BT-SA54,"BT Original Samsung A54",Baterai,"Galaxy A54 5G",14,5,145000,230000,90
+FC-RM12,"Flex Charge RM Note 12",Flexibel,"Redmi Note 12 4G",24,6,28000,650000,0
+BC-OPR8,"Backdoor Oppo Reno 8T",Casing,"Oppo Reno 8T 4G",18,4,42000,95000,0
+LC-SA34,"LCD Amoled Galaxy A34",LCD,"Galaxy A34 5G",12,5,480000,720000,30
+BT-IP12,"Battery High Iphone 12",Baterai,"iPhone 12 / 12 Pro",14,5,165000,285000,60
+CN-IP14,"Connector Charger IP14",Flexibel,"iPhone 14 / 14 Plus",20,5,75000,150000,14
+CM-RM13,"Kamera Belakang RM 13",Kamera,"Redmi Note 13 5G",6,4,95000,185000,7
+SP-OPR9,"Speaker Buzzer Reno 9",Audio,"Oppo Reno 9 / 9 Pro",22,5,25000,60000,0
+LC-IA3+,"LCD Itel A300+",LCD,"Itel A100, A200, A300",8,2,105000,155000,7
